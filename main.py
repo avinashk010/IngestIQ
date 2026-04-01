@@ -13,7 +13,7 @@ from dotenv import load_dotenv
 load_dotenv()  # take environment variables from .env (especially openai api key)
 
 st.title("IngestIQ 📈")
-st.sidebar.title("News Article URLs")
+st.sidebar.title("Intelligent Web Content Research Tool")
 
 urls = []
 for i in range(3):
